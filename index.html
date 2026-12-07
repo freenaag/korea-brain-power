@@ -160,6 +160,17 @@
   .btn-ghost:hover{border-color:#fff;background:rgba(255,255,255,0.08);}
   .btn-line{background:transparent;color:var(--sky);border-color:var(--sky);}
   .btn-line:hover{background:var(--sky);color:#fff;}
+  /* 2027년 1월 겨울방학 캠프: 기존 CTA(금색)와 구분되는 강조색으로 한눈에 선택되도록 */
+  .btn-camp{
+    background:var(--ember);
+    color:#fff;
+    white-space:normal;
+    text-align:center;
+    line-height:1.35;
+    box-shadow:0 16px 32px -20px rgba(198,55,31,0.85);
+  }
+  .btn-camp:hover{transform:translateY(-2px);box-shadow:0 20px 36px -18px rgba(198,55,31,0.9);}
+  .btn-camp .arr{font-size:13px;opacity:0.85;}
 
   /* ============ Hero ============ */
   .hero{
@@ -224,6 +235,14 @@
     text-shadow:0 1px 18px rgba(0,0,0,0.55), 0 1px 2px rgba(0,0,0,0.4);
   }
   .hero .btn-row{margin-top:34px;}
+  .hero-camp-note{
+    margin:18px 0 0;
+    font-family:'JetBrains Mono',monospace;
+    font-size:12.5px;
+    letter-spacing:0.02em;
+    color:rgba(255,255,255,0.78);
+    text-shadow:0 1px 12px rgba(0,0,0,0.6);
+  }
 
   /* ============ Manifesto ============ */
   .manifesto{
@@ -544,6 +563,7 @@
     }
     .hero-inner{padding:96px 0 56px;}
     .hero p.lede{font-size:16.5px;}
+    .hero-camp-note{font-size:11.5px;line-height:1.6;}
     .btn-row{gap:10px;}
     .btn{padding:14px 20px;font-size:14px;flex:1 1 auto;justify-content:center;}
     .manifesto{padding:64px 0;}
@@ -586,10 +606,12 @@
     <h1>5분에 책 <em>1권</em> 읽는<br>사람으로 훈련합니다</h1>
     <p class="lede">AI가 지식을 만드는 시대, 인간에게 더 필요한 것은 빠르게 읽고 생각하는 힘입니다. 잠자는 우뇌를 깨우는 책장 빠르게 넘기기부터 시작해, 집중력과 시야 확장, 이미지 인지를 훈련합니다.</p>
     <div class="btn-row">
+      <a class="btn btn-camp" href="https://docs.google.com/forms/d/e/1FAIpQLSfeTst8rh34z1dmE53uUWy8hGD_A80MSiLYwj41gHiqu-tM1w/viewform" target="_blank" rel="noopener noreferrer">2027년 1월 겨울방학 캠프 신청하기 <span class="arr" aria-hidden="true">↗</span></a>
       <a class="btn btn-primary" href="https://docs.google.com/forms/d/e/1FAIpQLScBBaF3Qj1ENeheMrfTtTcBbcMoFBAdaJM-ecwPxCLLR9C2Og/viewform" target="_blank" rel="noopener noreferrer">무료 체험 시작하기</a>
       <a class="btn btn-ghost" href="#program">프로그램 알아보기</a>
       <a class="btn btn-ghost" href="#franchise">교육·가맹 문의하기</a>
     </div>
+    <p class="hero-camp-note">2027년 1월 5일(화) 시작 · 30일 300만 원 / 15일 200만 원 · 숙소·식사 포함 · 정원 50명 · 포항</p>
   </div>
 </header>
 
@@ -741,15 +763,19 @@
 </section>
 
 <!-- ============ CAMP ============ -->
-<section class="camp">
+<section class="camp" id="camp">
   <div class="wrap">
     <div class="camp-inner reveal">
-      <div class="eyebrow" style="color:#F4C263;">SUMMER / WINTER CAMP</div>
-      <h2 style="margin-top:16px;">우뇌를 깨우는<br>집중 독서캠프</h2>
-      <p class="prose">온라인 교육을 넘어, 방학마다 30~60일 집중형 독서훈련 캠프를 운영합니다. 규칙적인 생활과 운동, 독서, 집중훈련, 토론과 글쓰기를 결합해 독서에 자신감을 갖는 사람으로 변화하는 경험을 제공합니다.</p>
+      <div class="eyebrow" style="color:#F4C263;">2027 WINTER CAMP · 포항</div>
+      <h2 style="margin-top:16px;">우뇌를 깨우는<br>겨울방학 집중 독서캠프</h2>
+      <p class="prose">온라인 교육을 넘어, 방학에는 집중형 독서훈련 캠프로 이어집니다. <strong>2027년 1월 5일(화)</strong> 시작하며 <strong>30일 과정(300만 원)</strong>과 <strong>15일 과정(200만 원)</strong> 중 선택할 수 있고, 숙소·식사가 포함됩니다. 정원 50명, 장소는 포항이며, 규칙적인 생활과 운동, 독서, 집중훈련, 토론과 글쓰기를 결합해 독서에 자신감을 갖는 사람으로 변화하는 경험을 제공합니다.</p>
       <div class="stat-row">
-        <div class="stat"><div class="v mono">30–60</div><div class="l">일 집중 프로그램</div></div>
-        <div class="stat"><div class="v mono">6</div><div class="l">일과 결합 요소<br>(생활·운동·독서·훈련·토론·글쓰기)</div></div>
+        <div class="stat"><div class="v mono">1.5(화)</div><div class="l">2027년 캠프 시작</div></div>
+        <div class="stat"><div class="v mono">30일 · 15일</div><div class="l">과정 선택 (300만 · 200만 원)<br>숙소·식사 포함</div></div>
+        <div class="stat"><div class="v mono">50명</div><div class="l">정원 · 포항</div></div>
+      </div>
+      <div class="btn-row" style="margin-top:34px;">
+        <a class="btn btn-camp" href="https://docs.google.com/forms/d/e/1FAIpQLSfeTst8rh34z1dmE53uUWy8hGD_A80MSiLYwj41gHiqu-tM1w/viewform" target="_blank" rel="noopener noreferrer">2027년 1월 겨울방학 캠프 신청하기 <span class="arr" aria-hidden="true">↗</span></a>
       </div>
     </div>
   </div>
@@ -824,6 +850,7 @@
     <h2 class="reveal">지금, 하루 5분의<br>독서훈련을 시작하세요</h2>
     <p class="sub reveal">읽는 속도가 달라지면, 배울 수 있는 세상의 크기도 달라집니다.</p>
     <div class="btn-row reveal">
+      <a class="btn btn-camp" href="https://docs.google.com/forms/d/e/1FAIpQLSfeTst8rh34z1dmE53uUWy8hGD_A80MSiLYwj41gHiqu-tM1w/viewform" target="_blank" rel="noopener noreferrer">2027년 1월 겨울방학 캠프 신청하기 <span class="arr" aria-hidden="true">↗</span></a>
       <a class="btn btn-primary" href="https://docs.google.com/forms/d/e/1FAIpQLScBBaF3Qj1ENeheMrfTtTcBbcMoFBAdaJM-ecwPxCLLR9C2Og/viewform" target="_blank" rel="noopener noreferrer">무료 체험 시작하기</a>
       <a class="btn btn-ghost" href="#program">프로그램 알아보기</a>
       <a class="btn btn-ghost" href="https://docs.google.com/forms/d/e/1FAIpQLScBBaF3Qj1ENeheMrfTtTcBbcMoFBAdaJM-ecwPxCLLR9C2Og/viewform" target="_blank" rel="noopener noreferrer">교육·가맹 문의하기</a>
